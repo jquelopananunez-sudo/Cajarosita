@@ -75,7 +75,7 @@ public class Ejercicio01 {
 		frmMochilaJhoriQuelopana.getContentPane().add(textField);
 		textField.setColumns(10);
 		
-		btnNewButton = new JButton("procesar");
+		btnNewButton = new JButton("elaborar");
 		btnNewButton.setBounds(342, 32, 84, 20);
 		frmMochilaJhoriQuelopana.getContentPane().add(btnNewButton);
 		
